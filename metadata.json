@@ -1,0 +1,6 @@
+{
+  "name": "Mulla smael",
+  "description": "Mobile note-taking, smart spreadsheets, drawing studio, and group distribution app created by Ismail Safaa Abdullah Al-Dossari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

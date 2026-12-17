@@ -1,0 +1,11 @@
+{
+  "appId": "com.aldossari.mullasmael",
+  "appName": "Mulla smael",
+  "webDir": "dist",
+  "backgroundColor": "#06332c",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}

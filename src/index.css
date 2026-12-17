@@ -1,0 +1,95 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+    --font-arabic: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f4f6f5;
+    color: #0f1f1c;
+    overflow-x: hidden;
+  }
+
+  .dark body {
+    background-color: #091210;
+    color: #edf3f1;
+  }
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* Rich text editor clean typography */
+.rich-editor-surface:focus {
+  outline: none;
+}
+
+.rich-editor-surface h1 {
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0.5rem 0 0.35rem;
+}
+
+.rich-editor-surface h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0.45rem 0 0.25rem;
+}
+
+.rich-editor-surface ul {
+  list-style-type: disc;
+  padding-inline-start: 1.35rem;
+  margin: 0.35rem 0;
+}
+
+.rich-editor-surface ol {
+  list-style-type: decimal;
+  padding-inline-start: 1.35rem;
+  margin: 0.35rem 0;
+}
+
+.rich-editor-surface p {
+  margin: 0.25rem 0;
+}
+
+.rich-editor-surface blockquote {
+  padding-inline-start: 0.875rem;
+  margin: 0.5rem 0;
+  opacity: 0.85;
+  font-style: italic;
+}
+
+/* Custom subtle scrollbars for toolbars and tables */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
